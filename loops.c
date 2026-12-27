@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdint.h>
 
 int main(void) {
     
@@ -13,6 +14,10 @@ int main(void) {
         count--;
     } 
     printf(" Liftoff!\n");
+
+    for (uint16_t i = 0; i < 300; i++) {
+    printf("%d\n", i);
+    }
 
     return 0;
 
