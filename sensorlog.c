@@ -12,6 +12,8 @@ int main(void)
     size_t count = sizeof(temps) / sizeof(temps[0]);
     int threshold = 30;
 
+    printReadings(temps, count);
+
     printf("The average temperature is: %.2f\n", averageOf(temps, count));
 
     printf("The Lowest temperature is: %d\n", minOf(temps, count));
@@ -96,7 +98,15 @@ size_t countAbove(const int arr[], size_t n, int threshold)
     return aboveThreshold;
 }
 
-/*void printReadings(const int arr[], size_t n)
+void printReadings(const int arr[], size_t n)
 {
-    
-}*/
+    printf("Readings: ");
+
+    for(size_t i = 0; i < n; i++)
+    {
+        printf("%d ", arr[i]);
+
+    }
+    printf("\n\n");
+
+}
